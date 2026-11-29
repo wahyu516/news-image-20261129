@@ -6,6 +6,8 @@
 
 A program that writes one 1024x1024 PNG summing up Sunday 29 November 2026's world news — Spain's snap election, Ukraine's power-grid warning, Taiwan's local elections, and El Niño floods in Peru and Ecuador — to /output/entry.png.
 
+The image is a newspaper front page with four photo panels and a footer of the day's other stories. It is deterministic: two runs write the same bytes.
+
 ## Run it
 
 ```sh
